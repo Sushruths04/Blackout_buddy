@@ -26,6 +26,22 @@ tags:
 
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/llama.cpp-444444?style=for-the-badge" alt="llama.cpp"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"></p>
 
+<p align="center">
+<img src="docs/media/Blackout_buddy.png" width="75%" alt="Running locally, no network needed" title="Running locally, no network needed">
+<br><sub>Running locally, no network needed</sub></p>
+
+## At a glance
+
+```mermaid
+flowchart LR
+n0["Describe the emergency"] --> n1["Router"] --> n2["Reviewed guidance cards<br/>shown at once"]
+n2 --> n3{"Local model<br/>available?"}
+n3 -->|yes| n4["Short explanation<br/>from the card only"]
+n3 -->|no| n5["Cards still work"]
+classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
+class n0,n1,n2,n3,n4,n5 s
+```
+
 Blackout Buddy is an offline emergency field guide with optional local-LLM
 enrichment. Reviewed, source-attributed cards render immediately; a local GGUF
 model can add a short explanation using only retrieved card content.
