@@ -22,8 +22,9 @@ tags:
   - tiny-titan
   - off-brand
 ---
+<p align="center"><img src="docs/banner.svg" alt="Blackout Buddy" width="100%"></p>
 
-# Blackout Buddy
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/llama.cpp-444444?style=for-the-badge" alt="llama.cpp"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"></p>
 
 Blackout Buddy is an offline emergency field guide with optional local-LLM
 enrichment. Reviewed, source-attributed cards render immediately; a local GGUF
