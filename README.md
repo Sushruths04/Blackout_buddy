@@ -1,6 +1,6 @@
 <img src="docs/media/header.webp" width="100%" alt="Blackout Buddy. First-aid and emergency help that works offline.">
 
-**When the power goes, so does the search bar.** Blackout Buddy keeps short, sourced emergency cards on your own computer, so help is there without a signal.
+Blackout Buddy gives first-aid and emergency instructions without an internet connection. Its cards are short, name their source and are stored on your own computer.
 
 > It gives general first-aid information. It does not replace a doctor or emergency services. If you can call for help, call first.
 
@@ -8,7 +8,7 @@
 
 ## How it works
 
-<img src="docs/media/how-it-works.webp" width="100%" alt="1. Ask: Choose or describe the emergency. 2. Find: It searches a guide stored on your device. 3. Show: A card with its source appears right away. 4. Explain: A small local model can add detail.">
+<img src="docs/media/how-it-works.webp" width="100%" alt="Ask: Choose or describe the emergency. Find: It searches a guide stored on your device. Show: A card with its source appears right away. Explain: A small local model can add detail.">
 
 ## Why it is built this way
 
